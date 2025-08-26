@@ -1,0 +1,13 @@
+{
+    "type": "code",
+    "modid": "rubberbandaid",
+    "name": "Rubberbandaid",
+    "authors": [
+        "Chronolegionnaire"
+    ],
+    "description": "Potential Bandaid for rubber banding.",
+    "version": "1.0.0",
+    "dependencies": {
+        "game": ""
+    }
+}
